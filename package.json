@@ -1,0 +1,39 @@
+{
+  "name": "modheader-alternative-zero-telemetry",
+  "version": "1.1.0",
+  "description": "Zero-dependency, zero-telemetry Node.js CLI & ESM library to compile Copy-as-cURL commands and .env secrets into Chrome Manifest V3 declarativeNetRequest HTTP header rules, CORS preflight headers, and offline JWT audits.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "bin": {
+    "headervault-cli": "./cli.mjs",
+    "modheader-alt": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "modheader-alternative",
+    "http-headers",
+    "declarative-net-request",
+    "manifest-v3",
+    "chrome-extension",
+    "cors",
+    "jwt-decoder",
+    "zero-telemetry",
+    "privacy",
+    "curl-parser"
+  ],
+  "author": "SnapSuite Labs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/holok1815-S-04/modheader-alternative-zero-telemetry.git"
+  },
+  "homepage": "https://chromewebstore.google.com/detail/mekgfdmfeecjffojgdpiogmdhdgbphfn"
+}
